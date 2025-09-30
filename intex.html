@@ -1,19 +1,57 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Моя сторінка</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Налаштування</title>
+
+  <!-- Шрифт -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="resources/reset.css" />
+  <link rel="stylesheet" href="resources/styles.css" />
 </head>
 <body>
-  <header>
-    <h1>Вітаю на моїй сторінці</h1>
-  </header>
-  <main>
-    <p>Це основний контент згідно з макетом.</p>
+  <main class="settings-page">
+    <nav class="breadcrumbs" style="margin: 24px 0 0 24px; font-size: 16px;">
+  <a href="settings.html" style="color:#781d49; text-decoration:none; font-weight:500;">Setting</a>
+</nav>
+    <h1 class="page-title">Налаштування</h1>
+
+    <nav class="settings-tabs">
+      <button class="tab active">All settings</button>
+      <button class="tab">Published</button>
+      <button class="tab">BTC</button>
+      <button class="tab">USDT</button>
+      <button class="tab">TON</button>
+    </nav>
+
+
+    <div class="settings-table">
+      <div class="table-header">
+        <span class="column-name">Setting name</span>
+        <span class="column-status">Status</span>
+      </div>
+
+      <div class="setting-row">
+        <a href="#" class="setting-name">Content</a>
+        <span class="setting-status draft">Draft</span>
+        <button class="delete-btn" aria-label="Видалити"></button>
+      </div>
+
+      <div class="setting-row">
+        <a href="#" class="setting-name">Content</a>
+        <span class="setting-status active">Active</span>
+        <button class="delete-btn" aria-label="Видалити"></button>
+      </div>
+
+      <div class="setting-row">
+        <a href="#" class="setting-name">Content</a>
+        <span class="setting-status draft">Draft</span>
+        <button class="delete-btn" aria-label="Видалити"></button>
+      </div>
+    </div>
   </main>
-  <footer>
-    <p>© 2025</p>
-  </footer>
 </body>
 </html>
