@@ -8,83 +8,48 @@
   <link rel="stylesheet" href="resources/reset.css" />
   <link rel="stylesheet" href="resources/styles.css" />
   <style>
-    .breadcrumbs {
-      margin: 32px 0 0 32px;
-      font-size: 16px;
-      display: flex;
-      gap: 8px;
-      color: #2e7d32;
-    }
-    .breadcrumbs a {
-      color: #2e7d32;
-      text-decoration: none;
-      font-weight: 500;
-    }
-    .breadcrumbs span {
-      color: #888;
-    }
-    .wide-box {
-      width: 100%;
-      min-width: 600px;
-      max-width: 900px;
-      margin: 0 auto 32px auto;
-      box-sizing: border-box;
-    }
-    @media (max-width: 950px) {
-      .wide-box {
-        min-width: unset;
-        max-width: 98vw;
-      }
-    }
+    .breadcrumbs { margin: 32px 0 0 32px; font-size: 16px; display: flex; gap: 8px; color: #2e7d32; }
+    .breadcrumbs a { color: #2e7d32; text-decoration: none; font-weight: 500; }
+    .breadcrumbs span { color: #888; }
+    .wide-box { width:100%; min-width:600px; max-width:900px; margin:0 auto 32px auto; box-sizing:border-box; }
+    @media (max-width:950px) { .wide-box { min-width: unset; max-width: 98vw; } }
   </style>
 </head>
 <body>
   <nav class="breadcrumbs">
-    <a href="index.html">Home</a>
-    <span>/</span>
-    <span>Setting Name</span>
-    <span>/</span>
-    <a href="formulas.html">Formula Name</a>
+    <a href="index.html">Home</a><span>/</span><span>Setting Name</span><span>/</span><a href="formulas.html">Formula Name</a>
   </nav>
 
   <div class="container" style="max-width:1200px; margin:0 auto; display:flex; flex-direction:column; align-items:center;">
-    <!-- Заголовок і кнопки -->
     <div style="width:100%; max-width:900px; display:flex; justify-content:space-between; align-items:center; margin:32px auto 24px auto;">
       <h1 class="page-title" style="margin:0;">Setting Name</h1>
       <div class="top-buttons" style="display:flex; gap:12px;">
-        <button class="discard-btn">Discard</button>
-        <button class="save-btn">Save</button>
-        <a href="formulas.html" class="create-btn" style="text-decoration:none; color:inherit;">Create Formula</a>
+        <button id="discardSettingBtn">Discard</button>
+        <button id="saveSettingBtn">Save</button>
+        <!-- перетворено на кнопку, щоб JS міг перехопити -->
+        <button id="createSettingBtn" class="create-btn" style="background:transparent; border:none; cursor:pointer;">Create Formula</button>
       </div>
     </div>
 
-    <!-- Поле вводу -->
     <div class="input-wrapper wide-box">
-      <label class="title" for="setting-name">Enter setting name</label>
-      <input type="text" id="setting-name" class="input-title" placeholder="My formula setup" />
+      <label class="title" for="settingTitle">Enter setting name</label>
+      <input type="text" id="settingTitle" class="input-title" placeholder="My formula setup" />
     </div>
 
-    <!-- Порожній стан -->
-    <section class="settings-empty" style="width:100%; max-width:700px; margin: 32px auto;">
+    <!-- Один пустий стан (з id) — скрипт буде його ховати/показувати -->
+    <section id="emptyState" class="settings-empty" style="width:100%; max-width:700px; margin: 32px auto; text-align:center;">
       <img src="resources/empty-settings.svg" alt="No formulas yet" class="empty-image" />
       <p class="empty-message">Oopsie, seems that you have no formulas yet. Create your first formula!</p>
-      <a href="formulas.html" class="create-btn" style="text-decoration:none; color:inherit;">+ Create Formula</a>
+      <button id="createFromEmptyBtn" class="create-btn" style="margin-top:8px;">+ Create Formula</button>
     </section>
 
-    <!-- Список формул -->
     <section class="settings-list wide-box">
       <h2 class="section-title">Formulas</h2>
-      <div class="settings-item">
-        <span>BTC increase each 2 sec for T-Shirts</span>
-        <div class="icons-wrapper">
-          <button class="edit-btn" aria-label="Edit"></button>
-          <button class="delete-btn" aria-label="Delete"></button>
-        </div>
-      </div>
-      <div class="settings-item">
-        <span>BTC decrease each 2 sec for T-Shirts</span>
-        <div class="icons-wrapper">
-          <button class="edit-btn" aria-label="Edit"></button>
-          <button class="delete-btn" aria-label="Delete"></button>
-        </div>
-      </div>
+      <div id="settingsListContainer"><!-- JS рендерить сюди --></div>
+    </section>
+  </div>
+
+  <!-- підключення скрипту -->
+  <script src="settings.js"></script>
+</body>
+</html>
