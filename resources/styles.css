@@ -1,0 +1,360 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 20px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.settings-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 8px 16px;
+  border: none;
+  background-color: #eee;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.tab.active {
+  background-color: #d4f4dd;
+  color: #2e7d32;
+}
+
+.settings-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  padding: 8px 16px;
+  background-color: #eaeaea;
+  border-radius: 6px;
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff;
+  border-radius: 6px;
+}
+
+.setting-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.setting-status {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.setting-status.active {
+  background-color: #D4F4DD;
+  color: #2E7D32;
+}
+
+.setting-status.draft {
+  background-color: #F0F0F0;
+  color: #888;
+}
+
+/* ✅ Твоя правильна частина — смітник */
+.delete-btn {
+  width: 24px;
+  height: 24px;
+  background-image: url('trash-icon.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: none;
+  cursor: pointer;
+}
+
+/* ✅ Додано: олівець з таким самим стилем */
+.edit-btn {
+  width: 24px;
+  height: 24px;
+  background-image: url('edit-icon.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: none;
+  cursor: pointer;
+}
+
+/* Додаткові стилі для структури */
+.breadcrumbs {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.input-title {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 300px;
+  margin-bottom: 12px;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.discard-btn,
+.save-btn,
+.create-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.discard-btn {
+  background-color: #eee;
+  color: #333;
+}
+
+.save-btn {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.create-btn {
+  background-color: #000;
+  color: white;
+}
+
+.settings-empty {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.empty-image {
+  width: 120px;
+  margin-bottom: 16px;
+}
+
+.empty-message {
+  font-style: italic;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.settings-list {
+  margin-top: 40px;
+}
+
+.settings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+/* Рамка для верхнього і нижнього блоку */
+.framed-box {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f1f1f1;
+  color: #303030;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  margin-bottom: 12px;
+}
+
+.input-wrapper {
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 36px;
+}
+
+.title {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 450;
+}
+
+.input-title {
+  padding: 6px 12px;
+  border: 1px solid #8a8a8a;
+  border-radius: 8px;
+  background-color: #fdfdfd;
+  width: 100%;
+}
+
+.top-buttons {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  gap: 12px;
+  z-index: 1000;
+}
+
+.discard-btn,
+.save-btn,
+.create-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+.discard-btn {
+  background-color: #fff;
+  box-shadow: inset 0 -1px 0 #b5b5b5, inset -1px 0 0 #e3e3e3,
+              inset 1px 0 0 #e3e3e3, inset 0 1px 0 #e3e3e3;
+  color: #303030;
+}
+
+.save-btn,
+.create-btn {
+  background-color: #303030;
+  color: #fff;
+  box-shadow: inset 0 1px 2px rgba(255,255,255,0.4),
+              0 2px 4px rgba(0,0,0,0.3),
+              0 6px 12px rgba(0,0,0,0.2);
+}
+
+.save-btn:hover,
+.create-btn:hover {
+  background-color: #0d0d0d;
+  transition: background-color 200ms ease;
+}
+
+.settings-empty {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 40px 16px 64px;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.empty-image {
+  width: 148px;
+  margin-bottom: 27px;
+}
+
+.empty-message {
+  font-size: 14px;
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+
+.settings-list {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+
+.settings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 44px;
+  padding: 0 12px;
+  border-top: 1px solid #e3e3e3;
+}
+
+.settings-item:first-child {
+  border-top: none;
+}
+
+.icons-wrapper {
+  display: flex;
+  gap: 30px;
+}
+
+.edit-btn,
+.delete-btn {
+  width: 20px;
+  height: 20px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-image: url('edit-icon.svg');
+}
+
+.delete-btn {
+  background-image: url('trash-icon.svg');
+}
+/* Для чорних кнопок */
+.create-btn,
+.save-btn {
+  color: #fff !important;
+}
+.create-btn:disabled,
+.save-btn:disabled {
+  color: #fff !important;
+  opacity: 0.6; /* або інший рівень прозорості */
+}

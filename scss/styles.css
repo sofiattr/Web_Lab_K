@@ -1,0 +1,62 @@
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  -webkit-transition: 0.3s all ease;
+  transition: 0.3s all ease;
+}
+
+body .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+body .container .card {
+  background: #fff;
+  border: 3px solid #2ecc71;
+  border-radius: 8px;
+  -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+body .container .card h2 {
+  font-family: "Montserrat", Arial, sans-serif;
+  color: #3498db;
+  font-size: clamp(20px, 2vw, 32px);
+}
+
+body .container .card p {
+  color: #090909;
+}
+
+body .container .card:hover {
+  background: #d1f5e0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 12px;
+  }
+  .container .card {
+    padding: 12px;
+  }
+  .container .card h2 {
+    font-size: clamp(18px, 2vw, 26px);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 4px;
+  }
+  .container .card {
+    padding: 8px;
+  }
+  .container .card h2 {
+    font-size: clamp(16px, 2vw, 22px);
+  }
+}
+/*# sourceMappingURL=styles.css.map */
